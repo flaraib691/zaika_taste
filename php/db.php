@@ -1,9 +1,9 @@
 <?php
 // php/db.php - Database Connection
-$host = "localhost";
-$user = "root";
-$pass = "";
-$dbname = "zaika_db";
+$host = "sql302.byetcluster.com";
+$user = "if0_43765979";
+$pass = "o7DDOmRFiwl8Jzr";
+$dbname = "if0_43765979_zaika_db";
 
 $conn = mysqli_connect($host, $user, $pass, $dbname);
 
